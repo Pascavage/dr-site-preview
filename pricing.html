@@ -179,6 +179,41 @@
 .lead,.blurb,.pp-pt p,.pillar p{text-wrap:pretty}
 .pp-band .sec-head{max-width:880px!important}
 @media (max-width:560px){.scale-table thead th:first-child,.scale-table tbody th{width:34%}}
+
+/* Dec 13: match the newer pages (founder/advisor landing pages + welcome pages) */
+.pr-hero{text-align:center;padding:72px 0 calc(96px + 28px)}
+.pr-hero .wrap{position:relative;z-index:2}
+.pr-kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(197,214,242,.18);font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ice)}
+.pr-h1{margin:26px auto 0;font-family:var(--serif);font-weight:600;font-size:66px;line-height:.98;letter-spacing:-.032em;color:var(--cream);max-width:12em;text-wrap:balance}
+.pr-h1 em{font-style:italic;color:var(--coral)}
+.pr-lead{margin:26px auto 0;max-width:600px;font-size:20px;line-height:1.55;color:var(--ice);text-wrap:pretty}
+.pr-trust{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 16px;margin-top:26px;font-size:13.5px;color:rgba(197,214,242,.92)}
+.pr-trust span{display:inline-flex;align-items:center;gap:8px}
+.pr-trust svg{width:15px;height:15px;flex:none}
+.pr-trust i{width:1px;height:14px;background:rgba(197,214,242,.28)}
+.pr-plans{position:relative;z-index:3;margin-top:-28px;border-radius:28px 28px 0 0;background:var(--bg);padding-top:56px!important}
+.pr-plans .bill-toggle{display:flex;width:max-content;margin:0 auto}
+.pr-plans .price-grid{margin-top:36px}
+.price-card{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;box-shadow:0 1px 2px rgba(15,30,61,.04)}
+.price-card[data-href]{cursor:pointer}
+.price-card[data-href]:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,30,61,.12);border-color:rgba(15,30,61,.18)}
+.price-card.feature[data-href]:hover{box-shadow:0 18px 44px rgba(255,107,92,.22)}
+.cred-card{transition:transform .2s ease,box-shadow .2s ease}
+.cred-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(15,30,61,.10)}
+.pillar{transition:transform .2s ease,box-shadow .2s ease}
+.pillar:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(15,30,61,.08)}
+.pp-band.strip{background:transparent!important;color:inherit;padding-top:0!important}
+.pp-band.strip>.wrap{background:var(--midnight);border-radius:28px;padding:clamp(36px,5vw,72px);position:relative;overflow:hidden;color:var(--cream)}
+.pp-band.strip>.wrap::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1.5px 1.5px,rgba(197,214,242,.10) 1.5px,transparent 1.6px) 0 0/24px 24px;pointer-events:none}
+.pp-band.strip>.wrap::after{content:"";position:absolute;right:-10%;top:-40%;width:60%;height:160%;background:radial-gradient(closest-side,rgba(255,107,92,.18),transparent 70%);pointer-events:none}
+.pp-band.strip>.wrap>*{position:relative;z-index:1}
+.pr-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(47,166,106,.14);border:1px solid rgba(47,166,106,.35);color:#7fe0ad;font-size:13px;font-weight:500}
+.pr-pill svg{width:14px;height:14px}
+.final-card{text-align:center}
+@media (max-width:1023px){.pr-h1{font-size:56px}.pr-plans{margin-top:-24px;border-radius:24px 24px 0 0}.pr-hero{padding-bottom:calc(80px + 24px)}}
+@media (max-width:560px){.pr-hero{padding:44px 0 calc(64px + 20px)}.pr-h1{font-size:clamp(38px,10vw,48px)}.pr-br{display:none}.pr-lead{font-size:17px}.pr-trust i{display:none}.pr-plans{margin-top:-20px;border-radius:20px 20px 0 0;padding-top:40px!important}.pp-band.strip>.wrap{border-radius:20px;margin:0 16px}}
+@media (prefers-reduced-motion:reduce){.price-card,.cred-card,.pillar{transition:none}.price-card[data-href]:hover,.cred-card:hover,.pillar:hover{transform:none}}
+.pp-band.strip::before,.pp-band.strip::after{display:none!important}
 </style>
 <script src="preview-video.js"></script>
 </head>
@@ -240,19 +275,28 @@
 <main>
 
 <!-- ============ PRICING HERO ============ -->
-<section class="sec-pad-sm page-hero" data-screen-label="Pricing hero">
+<section class="sec-pad-sm page-hero pr-hero" data-screen-label="Pricing hero">
   <div class="wrap">
-    <div class="breadcrumb reveal">
-      <a href='./'>Home</a><span class="sep">/</span><span class="cur">Pricing</span>
-    </div>
-    <div class="sec-head center reveal" style="margin-top:8px;">
-      <span class="eyebrow center">Pricing</span>
-      <h1 class="section-title" style="margin-top:20px;">Start free.<br> <span class="accent-line">Scale when the book grows.</span></h1>
-      <p class="lead" style="margin-top:20px;max-width:600px;margin-left:auto;margin-right:auto;">Founders is free forever. Each tier includes a set number of internal and investor users together, so the people who need to see the numbers aren't a line item.</p>
-      <div class="bill-toggle reveal" role="tablist" aria-label="Billing period" style="transition-delay:.05s">
-        <button type="button" class="bt on" data-bill="monthly">Monthly</button>
-        <button type="button" class="bt" data-bill="annual">Annual <span class="bt-save">2 months free</span></button>
+    <div class="pr-hero-copy reveal">
+      <span class="pr-kicker">Pricing</span>
+      <h1 class="pr-h1">Start free. <br class="pr-br"><em>Scale when the book grows.</em></h1>
+      <p class="pr-lead">Founders is free forever. Each tier includes a set number of internal and investor users together, so the people who need to see the numbers aren't a line item.</p>
+      <div class="pr-trust">
+        <span><svg viewBox="0 0 15 15" fill="none" stroke="#FF6B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 7.5V13.75H2.5V7.5"/><path d="M1.25 4.375H13.75V7.5H1.25V4.375Z"/><path d="M7.5 13.75V4.375"/><path d="M7.5 4.375H4.69C3.83 4.375 3.13 3.67 3.13 2.81C3.13 1.95 3.83 1.25 4.69 1.25C6.88 1.25 7.5 4.375 7.5 4.375Z"/><path d="M7.5 4.375H10.31C11.17 4.375 11.88 3.67 11.88 2.81C11.88 1.95 11.17 1.25 10.31 1.25C8.13 1.25 7.5 4.375 7.5 4.375Z"/></svg> Free forever for one company</span>
+        <i aria-hidden="true"></i>
+        <span><svg viewBox="0 0 15 15" fill="none" stroke="#FF6B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="4.5" r="2"/><path d="M1.75 12.5c0-2.1 1.7-3.5 3.75-3.5s3.75 1.4 3.75 3.5"/><path d="M10 5.5h3.5M10 8h3.5"/></svg> No per-seat fees</span>
+        <i aria-hidden="true"></i>
+        <span><svg viewBox="0 0 15 15" fill="none" stroke="#FF6B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 4.5h4.5l1.5 1.5h6v6.5h-12z"/></svg> Files stay in your own Drive</span>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-pad hm-uni-host pr-plans" data-uni-first id="plans" data-screen-label="Plans">
+  <div class="wrap">
+    <div class="bill-toggle reveal" role="tablist" aria-label="Billing period">
+      <button type="button" class="bt on" data-bill="monthly">Monthly</button>
+      <button type="button" class="bt" data-bill="annual">Annual <span class="bt-save">2 months free</span></button>
     </div>
     <div class="price-grid">
       <div class="price-card feature reveal">
@@ -313,11 +357,11 @@
         </ul>
       </div>
     </div>
-    <p class="price-note">Every tier counts internal and investor users together — 3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale. There's no line item for an extra person inside your tier. Annual billing is two months free.</p>
+    <p class="price-note">Every tier counts internal and investor users together: 3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale. There's no line item for an extra person inside your tier. Annual billing is two months free.</p>
     <p class="price-note seat-line"><b>No per-seat fees</b>, up to your tier's user limit. <b>No per-page data room fees</b> on any plan.</p>
   </div>
 </section>
-<section class="strip sec-pad pp-band" data-screen-label="No per-page fees">
+<section class="strip sec-pad pp-band hm-uni-host" data-screen-label="No per-page fees">
   <div class="wrap">
     <div class="sec-head reveal" style="max-width:760px;">
       <span class="eyebrow on-dark">No per-page fees</span>
@@ -346,7 +390,7 @@
 </section>
 
 <!-- ============ ALWAYS INCLUDED ============ -->
-<section class="sec-pad" style="padding-top:24px;" data-screen-label="Always included">
+<section class="sec-pad hm-uni-host" style="padding-top:24px;" data-screen-label="Always included">
   <div class="wrap">
     <div class="sec-head center reveal">
       <span class="eyebrow center">Always included</span>
@@ -388,7 +432,7 @@
 </section>
 
 <!-- ============ WHAT SCALES ============ -->
-<section class="sec-pad" style="padding-top:0;" data-screen-label="What scales">
+<section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="What scales">
   <div class="wrap">
     <div class="sec-head center reveal">
       <span class="eyebrow center">Limits, in the open</span>
@@ -423,7 +467,7 @@
 </section>
 
 <!-- ============ COMPARISON MATRIX ============ -->
-<section class="sec-pad" style="padding-top:0;" data-screen-label="How pricing compares" id="compare">
+<section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="How pricing compares" id="compare">
   <div class="wrap">
     <div class="sec-head center reveal">
       <span class="eyebrow center">How the pricing compares</span>
@@ -450,7 +494,7 @@
 </section>
 
 <!-- ============ AI CREDITS ============ -->
-<section class="sec-pad" style="padding-top:0;" data-screen-label="AI credits">
+<section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="AI credits">
   <div class="wrap">
     <div class="sec-head center reveal">
       <span class="eyebrow center">AI credits</span>
@@ -489,7 +533,7 @@
 </section>
 
 <!-- ============ FAQ ============ -->
-<section class="sec-pad" style="padding-top:0;" data-screen-label="FAQ">
+<section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="FAQ">
   <div class="wrap">
     <div class="sec-head center reveal">
       <span class="eyebrow center">Questions, answered</span>
@@ -544,7 +588,7 @@
 <!-- Netlify Form "sales-inquiry". Keep data-netlify + netlify-honeypot in the DEPLOY SOURCE: Netlify strips them from the served HTML,
      so a later live snapshot will not have them. Replies: set the email notification for this form in Netlify (Forms > sales-inquiry). -->
 <style>#talk-to-sales [hidden]{display:none !important}</style><!-- .contact-form/.field set display:flex, which would otherwise override [hidden] -->
-<section class="sec-pad" id="talk-to-sales" data-screen-label="Talk to sales" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+<section class="sec-pad hm-uni-host" id="talk-to-sales" data-screen-label="Talk to sales">
   <div class="wrap contact-grid">
     <div class="contact-intro reveal">
       <span class="eyebrow">Talk to sales</span>
@@ -625,11 +669,11 @@
 </script>
 
 <!-- ============ FINAL CTA ============ -->
-<section class="sec-pad" style="padding-top:0;" data-screen-label="Final CTA">
+<section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="Final CTA">
   <div class="wrap">
     <div class="final-card reveal">
-      <span class="eyebrow on-dark" style="justify-content:center;display:flex;">Pricing</span>
-      <h2 class="display" style="margin-top:22px;">Start free. Scale when the book grows.</h2>
+      <span class="pr-pill"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg> Free for founders</span>
+      <h2 class="display" style="margin-top:22px;">Be ready when the term sheet&nbsp;lands.</h2>
       <p class="lead">Start on Founders for free — the full cap table, 3 users, and 1 scenario. Upgrade only when you outgrow the tier.</p>
       <div class="hero-cta">
         <a class="btn btn-accent btn-lg" href="https://app.diligenceready.com/signup?src=pricing">Start free <span class="arr">→</span></a>
@@ -847,5 +891,9 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e
 <script src="nav.js?v=1112" defer></script>
 <div id="dr-preview-flag" style="position:fixed;left:16px;bottom:16px;z-index:9999;padding:8px 12px;border-radius:8px;background:#0F1E3D;color:#fff;font:500 12px/1.3 Inter,system-ui,sans-serif;box-shadow:0 8px 24px -8px rgba(0,0,0,.4);pointer-events:none;">Preview copy · not the live site</div>
 <script>document.addEventListener("submit",function(e){var f=e.target;if(f&&f.tagName==="FORM"){e.preventDefault();var b=f.querySelector("[type=submit]");if(b){b.textContent="Forms are off in this preview";b.disabled=true;}}},true);</script>
+<script>
+/* whole plan card clicks through to its button (welcome-page pattern) */
+(function(){document.querySelectorAll('.price-card').forEach(function(c){var a=c.querySelector('a.btn[href]');if(!a)return;c.setAttribute('data-href',a.href);c.addEventListener('click',function(e){if(e.target.closest('a,button'))return;a.click();});});})();
+</script>
 </body>
 </html>
