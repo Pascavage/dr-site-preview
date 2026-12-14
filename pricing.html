@@ -149,6 +149,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@300;400;450;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css?v=1112" />
+<link rel="stylesheet" href="home.css?v=1120" />
 <style>/* /pricing page styles (page-scoped; kept inline so no other page changes) */
 .pp-band .pp-points{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .pp-band .pp-pt{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:22px 22px 20px;background:rgba(255,255,255,.03)}
@@ -214,6 +215,18 @@
 @media (max-width:560px){.pr-hero{padding:44px 0 calc(64px + 20px)}.pr-h1{font-size:clamp(38px,10vw,48px)}.pr-br{display:none}.pr-lead{font-size:17px}.pr-trust i{display:none}.pr-plans{margin-top:-20px;border-radius:20px 20px 0 0;padding-top:40px!important}.pp-band.strip>.wrap{border-radius:20px;margin:0 16px}}
 @media (prefers-reduced-motion:reduce){.price-card,.cred-card,.pillar{transition:none}.price-card[data-href]:hover,.cred-card:hover,.pillar:hover{transform:none}}
 .pp-band.strip::before,.pp-band.strip::after{display:none!important}
+
+/* Dec 13 pass 3: elements from the advisor page */
+.pr-hero .lp-pill{margin-top:24px}
+.pr-hero .pr-lead{margin-top:22px}
+.pillar .pic{width:46px;height:46px;border-radius:11px;background:#fff1ee!important;color:var(--coral)!important;display:grid;place-items:center;transition:transform .3s cubic-bezier(.3,1.6,.5,1),background .3s ease,color .3s ease}
+.pillar .pic svg{width:22px!important;height:22px!important}
+.pillar:hover .pic{transform:translateY(-2px) rotate(-4deg);background:var(--coral)!important;color:#fff!important}
+.price-card.feature .ribbon{background:#FFEDEA;color:var(--coral-ink-s,#c2453a);border:1px solid rgba(255,107,92,.35)}
+.bill-toggle .bt-save,.pr-plans .bill-toggle .bt-save{background:#e6f4ec;color:#1f7a4d;font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:0;text-transform:none;border-radius:6px;padding:2px 7px}
+.bill-toggle .bt.on .bt-save{background:rgba(159,227,182,.2);color:#bdeccd}
+.price-feats .soon,.scale-table .soon{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:0;text-transform:none;background:#fdf3e2;color:#a96b12;border-radius:6px;padding:2px 7px}
+.pr-plans .hm-cta-foot{margin-top:28px}
 </style>
 <script src="preview-video.js"></script>
 </head>
@@ -280,8 +293,9 @@
     <div class="pr-hero-copy reveal">
       <span class="pr-kicker">Pricing</span>
       <h1 class="pr-h1">Start free. <br class="pr-br"><em>Scale when the book grows.</em></h1>
+      <span class="lp-pill"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg> Free for founders</span>
       <p class="pr-lead">Founders is free forever. Each tier includes a set number of internal and investor users together, so the people who need to see the numbers aren't a line item.</p>
-      <div class="pr-trust">
+      <div class="pr-trust hm-trust">
         <span><svg viewBox="0 0 15 15" fill="none" stroke="#FF6B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 7.5V13.75H2.5V7.5"/><path d="M1.25 4.375H13.75V7.5H1.25V4.375Z"/><path d="M7.5 13.75V4.375"/><path d="M7.5 4.375H4.69C3.83 4.375 3.13 3.67 3.13 2.81C3.13 1.95 3.83 1.25 4.69 1.25C6.88 1.25 7.5 4.375 7.5 4.375Z"/><path d="M7.5 4.375H10.31C11.17 4.375 11.88 3.67 11.88 2.81C11.88 1.95 11.17 1.25 10.31 1.25C8.13 1.25 7.5 4.375 7.5 4.375Z"/></svg> Free forever for one company</span>
         <i aria-hidden="true"></i>
         <span><svg viewBox="0 0 15 15" fill="none" stroke="#FF6B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="4.5" r="2"/><path d="M1.75 12.5c0-2.1 1.7-3.5 3.75-3.5s3.75 1.4 3.75 3.5"/><path d="M10 5.5h3.5M10 8h3.5"/></svg> No per-seat fees</span>
@@ -359,6 +373,11 @@
     </div>
     <p class="price-note">Every tier counts internal and investor users together: 3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale. There's no line item for an extra person inside your tier. Annual billing is two months free.</p>
     <p class="price-note seat-line"><b>No per-seat fees</b>, up to your tier's user limit. <b>No per-page data room fees</b> on any plan.</p>
+    <div class="hm-who-foot hm-cta-foot reveal">
+      <p><strong>Free for founders, always.</strong> Moving over from a spreadsheet or another tool? Ask about white-glove onboarding.</p>
+      <a class="hm-btn hm-btn-coral" href="https://app.diligenceready.com/signup?src=pricing" data-cta="start_free" data-loc="plans">Start free <svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.33333 8H12.6667"/><path d="M8 3.33333L12.6667 8L8 12.6667"/></svg></a>
+    </div>
+
   </div>
 </section>
 <section class="strip sec-pad pp-band hm-uni-host" data-screen-label="No per-page fees">
@@ -532,6 +551,46 @@
   </div>
 </section>
 
+<section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="Guides">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">From the Learn hub</span>
+      <h2 class="section-title" style="margin-top:18px;">Plain-English guides.</h2>
+      <p class="lead">Short, practical explainers on pricing, data rooms and cap tables. <a href='./learn/'>Browse all guides →</a></p>
+    </div>
+    <div class="learn-grid">
+      <a class='learn-card reveal' href='./learn/data-room-pricing' style='transition-delay:0s'>
+        <span class="lc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></span>
+        <span class="kicker">Pricing</span>
+        <h3>How data room pricing works</h3>
+        <p>Per-page, per-user and flat pricing, side by side, and what each one costs as a deal grows.</p>
+        <span class="rm">Read the guide →</span>
+      </a>
+      <a class='learn-card reveal' href='./learn/what-is-a-data-room' style='transition-delay:0.06s'>
+        <span class="lc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10.5 11V9.5a1.5 1.5 0 0 1 3 0V11"/></svg></span>
+        <span class="kicker">Fundamentals</span>
+        <h3>What is a data room?</h3>
+        <p>What goes in one, who sees what, and why it matters when diligence starts.</p>
+        <span class="rm">Read the guide →</span>
+      </a>
+      <a class='learn-card reveal' href='./learn/what-is-a-cap-table' style='transition-delay:.12s'>
+        <span class="lc-ico lc-pie" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path class="ic-slice" d="M22 12A10 10 0 0 0 12 2v10z"/></svg></span>
+        <span class="kicker">Fundamentals</span>
+        <h3>What is a cap table?</h3>
+        <p>What a capitalization table records, why it matters, and when a spreadsheet stops being enough.</p>
+        <span class="rm">Read the guide →</span>
+      </a>
+      <a class='learn-card reveal' style='transition-delay:.18s' href='./learn/how-to-get-diligence-ready'>
+        <span class="lc-ico lc-rocket" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g class="ic-flame"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/></g><g class="ic-body"><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/><circle cx="16.5" cy="7.5" r="1.2"/></g></svg></span>
+        <span class="kicker">Getting ready</span>
+        <h3>How to get diligence-ready</h3>
+        <p>A practical checklist to keep the documents, numbers, and trail in order before the term sheet lands.</p>
+        <span class="rm">Read the guide →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============ -->
 <section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="FAQ">
   <div class="wrap">
@@ -672,9 +731,9 @@
 <section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="Final CTA">
   <div class="wrap">
     <div class="final-card reveal">
-      <span class="pr-pill"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg> Free for founders</span>
+      <span class="lp-pill lp-pill-final"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg> Free for founders</span>
       <h2 class="display" style="margin-top:22px;">Be ready when the term sheet&nbsp;lands.</h2>
-      <p class="lead">Start on Founders for free — the full cap table, 3 users, and 1 scenario. Upgrade only when you outgrow the tier.</p>
+      <p class="lead">Start on Founders for free with the full cap table, 3 users and 1 scenario. Upgrade only when you outgrow the tier.</p>
       <div class="hero-cta">
         <a class="btn btn-accent btn-lg" href="https://app.diligenceready.com/signup?src=pricing">Start free <span class="arr">→</span></a>
         <a class='btn btn-ghost btn-lg' href='./#contact'>Contact</a>
