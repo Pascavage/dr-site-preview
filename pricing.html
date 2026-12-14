@@ -109,7 +109,7 @@
     {
       "@type": "Question",
       "name": "Do you charge per seat?",
-      "acceptedAnswer": { "@type": "Answer", "text": "No per-seat fees. There's no line item for an extra person inside your tier. Each tier includes a set number of internal and investor users together — 3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale — so adding an investor doesn't add to the bill until you outgrow the tier." }
+      "acceptedAnswer": { "@type": "Answer", "text": "No per-seat fees. There’s no line item for an extra person inside your tier. Each tier includes a set number of internal and investor users together (3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale), so adding an investor doesn’t add to the bill until you outgrow the tier." }
     },
     {
       "@type": "Question",
@@ -133,7 +133,7 @@
     },
     {
       "@type": "Question",
-      "name": "What's the annual discount?",
+      "name": "What’s the annual discount?",
       "acceptedAnswer": { "@type": "Answer", "text": "Two months free: pay ten months for twelve. Standard works out to $82.50/mo, billed as $990/year." }
     },
     {
@@ -227,10 +227,17 @@
 .bill-toggle .bt.on .bt-save{background:rgba(159,227,182,.2);color:#bdeccd}
 .price-feats .soon,.scale-table .soon{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:0;text-transform:none;background:#fdf3e2;color:#a96b12;border-radius:6px;padding:2px 7px}
 .pr-plans .hm-cta-foot{margin-top:28px}
+
+/* Dec 13 pass 4: talk to sales styled like the homepage contact section */
+#talk-to-sales .contact-alt{margin-top:14px}
+#talk-to-sales .contact-alt:first-of-type{margin-top:30px}
+#talk-to-sales .contact-alt-addr .arr{transition:transform .2s ease;display:inline-block}
+#talk-to-sales .contact-alt-start:hover .arr{transform:translateX(3px)}
+#talk-to-sales .contact-form{box-shadow:0 1px 2px rgba(15,30,61,.04),0 24px 48px -28px rgba(11,22,45,.25)}
 </style>
 <script src="preview-video.js"></script>
 </head>
-<body>
+<body class="home-page">
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
@@ -294,7 +301,7 @@
       <span class="pr-kicker">Pricing</span>
       <h1 class="pr-h1">Start free. <br class="pr-br"><em>Scale when the book grows.</em></h1>
       <span class="lp-pill"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg> Free for founders</span>
-      <p class="pr-lead">Founders is free forever. Each tier includes a set number of internal and investor users together, so the people who need to see the numbers aren't a line item.</p>
+      <p class="pr-lead">Founders is free forever. Each tier includes a set number of internal and investor users together, so the people who need to see the numbers aren’t a line item.</p>
       <div class="pr-trust hm-trust">
         <span><svg viewBox="0 0 15 15" fill="none" stroke="#FF6B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 7.5V13.75H2.5V7.5"/><path d="M1.25 4.375H13.75V7.5H1.25V4.375Z"/><path d="M7.5 13.75V4.375"/><path d="M7.5 4.375H4.69C3.83 4.375 3.13 3.67 3.13 2.81C3.13 1.95 3.83 1.25 4.69 1.25C6.88 1.25 7.5 4.375 7.5 4.375Z"/><path d="M7.5 4.375H10.31C11.17 4.375 11.88 3.67 11.88 2.81C11.88 1.95 11.17 1.25 10.31 1.25C8.13 1.25 7.5 4.375 7.5 4.375Z"/></svg> Free forever for one company</span>
         <i aria-hidden="true"></i>
@@ -371,8 +378,8 @@
         </ul>
       </div>
     </div>
-    <p class="price-note">Every tier counts internal and investor users together: 3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale. There's no line item for an extra person inside your tier. Annual billing is two months free.</p>
-    <p class="price-note seat-line"><b>No per-seat fees</b>, up to your tier's user limit. <b>No per-page data room fees</b> on any plan.</p>
+    <p class="price-note">Every tier counts internal and investor users together: 3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale. There’s no line item for an extra person inside your tier. Annual billing is two months free.</p>
+    <p class="price-note seat-line"><b>No per-seat fees</b>, up to your tier’s user limit. <b>No per-page data room fees</b> on any plan.</p>
     <div class="hm-who-foot hm-cta-foot reveal">
       <p><strong>Free for founders, always.</strong> Moving over from a spreadsheet or another tool? Ask about white-glove onboarding.</p>
       <a class="hm-btn hm-btn-coral" href="https://app.diligenceready.com/signup?src=pricing" data-cta="start_free" data-loc="plans">Start free <svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.33333 8H12.6667"/><path d="M8 3.33333L12.6667 8L8 12.6667"/></svg></a>
@@ -385,7 +392,7 @@
     <div class="sec-head reveal" style="max-width:760px;">
       <span class="eyebrow on-dark">No per-page fees</span>
       <h2 class="section-title" style="color:var(--cream);margin-top:18px;">Priced for growing companies. <span style="font-style:italic;color:var(--coral);font-family:var(--serif)">Not&nbsp;per&nbsp;page.</span></h2>
-      <p class="lead" style="color:var(--ice);margin-top:22px;">Typical per-page data rooms charge by document volume, so the invoice can grow with the deal. Here the <a href='./learn/what-is-a-data-room' style="text-decoration:underline;text-underline-offset:2px;">data room</a> is part of your plan: your files stay in your own Google Drive or OneDrive, and nothing is charged by the page. We don't nickel-and-dime you per page. To see how per-page, per-user and flat pricing compare, read <a href='./learn/data-room-pricing' style="text-decoration:underline;text-underline-offset:2px;">how data room pricing works</a>.</p>
+      <p class="lead" style="color:var(--ice);margin-top:22px;">Typical per-page data rooms charge by document volume, so the invoice can grow with the deal. Here the <a href='./learn/what-is-a-data-room' style="text-decoration:underline;text-underline-offset:2px;">data room</a> is part of your plan: your files stay in your own Google Drive or OneDrive, and nothing is charged by the page. To see how per-page, per-user and flat pricing compare, read <a href='./learn/data-room-pricing' style="text-decoration:underline;text-underline-offset:2px;">how data room pricing works</a>.</p>
     </div>
     <div class="pp-points">
       <div class="pp-pt reveal">
@@ -412,7 +419,7 @@
 <section class="sec-pad hm-uni-host" style="padding-top:24px;" data-screen-label="Always included">
   <div class="wrap">
     <div class="sec-head center reveal">
-      <span class="eyebrow center">Always included</span>
+      <span class="eyebrow center">What you get</span>
       <h2 class="section-title" style="margin-top:18px;">Always included. <span class="accent-line">On every live plan.</span></h2>
     </div>
     <div class="feat-cards">
@@ -424,12 +431,12 @@
       <div class="pillar reveal" style="transition-delay:.05s">
         <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19V11M10 19V6M15 19v-5M20 19V9"/></svg></div>
         <h3>Financial reporting &amp; reminders</h3>
-        <p>Pick monthly, quarterly or annual, even if your year doesn't end in December. Each period opens on time and reminds you <a href='./learn/financial-reporting-for-startups' style="text-decoration:underline;text-underline-offset:2px;">which statements are due</a>.</p>
+        <p>Pick monthly, quarterly or annual, even if your year doesn’t end in December. Each period opens on time and reminds you <a href='./learn/financial-reporting-for-startups' style="text-decoration:underline;text-underline-offset:2px;">which statements are due</a>.</p>
       </div>
       <div class="pillar reveal" style="transition-delay:.1s">
         <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M8 5.5H6v14h12v-14h-2"/><path d="M9 13l2 2 4-4"/></svg></div>
         <h3>Diligence checklist</h3>
-        <p>Start from templates you control. Attach documents to each item, and the checklist shows what's matched and what's missing.</p>
+        <p>Start from templates you control. Attach documents to each item, and the checklist shows what’s matched and what’s missing.</p>
       </div>
       <div class="pillar reveal" style="transition-delay:.15s">
         <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h7l2 2h9v10H3z"/></svg></div>
@@ -439,7 +446,7 @@
       <div class="pillar reveal" style="transition-delay:.2s">
         <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M4 20L20 4"/></svg></div>
         <h3>No per-page data room fees</h3>
-        <p>Page count never changes the price. Your plan's data rooms are included.</p>
+        <p>Page count never changes the price. Your plan’s data rooms are included.</p>
       </div>
       <div class="pillar reveal" style="transition-delay:.25s">
         <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/><path d="M16 5.5a3 3 0 010 5M18 14c2 .6 3 2.3 3 5"/></svg></div>
@@ -501,7 +508,7 @@
       <tbody>
         <tr><th scope="row">What the data room costs</th><td class="no">Often $0.40–$0.85 for each page</td><td class="us">Nothing extra. It comes with your plan</td></tr>
         <tr><th scope="row">Where your files are</th><td class="no">You usually upload copies to their site</td><td class="us">They stay in your Google Drive or OneDrive</td></tr>
-        <tr><th scope="row">Adding people</th><td class="no">More people can raise the price</td><td class="us">No extra cost up to your plan's limit of 3, 10, 25 or 100</td></tr>
+        <tr><th scope="row">Adding people</th><td class="no">More people can raise the price</td><td class="us">No extra cost up to your plan’s limit of 3, 10, 25 or 100</td></tr>
         <tr><th scope="row">Seeing the price</th><td class="no">Usually you have to ask for a quote</td><td class="us">Listed on this page</td></tr>
         <tr><th scope="row">Free plan</th><td class="no">Rare</td><td class="us">Yes. Founders is free</td></tr>
         <tr><th scope="row">Cap table and checklist</th><td class="no">Ask whether a cap table tool is included</td><td class="us">Both included on every plan</td></tr>
@@ -517,8 +524,8 @@
   <div class="wrap">
     <div class="sec-head center reveal">
       <span class="eyebrow center">AI credits</span>
-      <h2 class="section-title" style="margin-top:18px;">AI that's included, <span class="accent-line">and easy to top&nbsp;up.</span></h2>
-      <p class="lead" style="margin-top:20px;max-width:680px;margin-left:auto;margin-right:auto;">Every plan includes monthly AI credits. A credit is how we price AI work in plain terms — a cap-table question costs a few, reading a signed SAFE into your cap table costs more. Your plan resets monthly; you only buy more if you want to.</p>
+      <h2 class="section-title" style="margin-top:18px;">AI that’s included, <span class="accent-line">and easy to top&nbsp;up.</span></h2>
+      <p class="lead" style="margin-top:20px;max-width:680px;margin-left:auto;margin-right:auto;">Every plan includes monthly AI credits. A credit is how we price AI work in plain terms: a cap table question costs a few, and reading a signed SAFE into your cap table costs more. Credits reset each month, and you only buy more if you want to.</p>
     </div>
     <div class="cred-head reveal">Need more? Buy credit packs</div>
     <div class="cred-grid">
@@ -613,7 +620,7 @@
       </div>
       <div class="faq-item reveal">
         <h3>Do you charge per seat?</h3>
-        <p>No per-seat fees. There's no line item for an extra person inside your tier. Each tier includes a set number of internal and investor users together — 3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale — so adding an investor doesn't add to the bill until you outgrow the tier.</p>
+        <p>No per-seat fees. There’s no line item for an extra person inside your tier. Each tier includes a set number of internal and investor users together (3 on Founders, 10 on Standard, 25 on Growth, 100 on Scale), so adding an investor doesn’t add to the bill until you outgrow the tier.</p>
       </div>
       <div class="faq-item reveal">
         <h3>How much does the Diligence Ready data room cost?</h3>
@@ -632,7 +639,7 @@
         <p>Every plan includes monthly credits for AI features like cap-table questions and reading signed documents into your cap table. Credits reset monthly. If you need more, credit packs start at $5 and get cheaper per credit the more you buy. Packs never expire.</p>
       </div>
       <div class="faq-item reveal">
-        <h3>What's the annual discount?</h3>
+        <h3>What’s the annual discount?</h3>
         <p>Two months free: pay ten months for twelve. Standard works out to $82.50/mo, billed as $990/year.</p>
       </div>
       <div class="faq-item reveal">
@@ -652,14 +659,36 @@
     <div class="contact-intro reveal">
       <span class="eyebrow">Talk to sales</span>
       <h2 class="section-title" style="margin-top:20px;">Questions before you pick a plan? <span class="accent-line">Ask us.</span></h2>
-      <p class="lead" style="margin-top:22px;">You don't need to talk to anyone to get started: Founders is free, and upgrading takes no sales call. If you'd rather talk first about a larger team, becoming a Trusted Advisor, or which plan fits, leave a note and a real person on our team will reply.</p>
-      <a class="contact-email" href="https://app.diligenceready.com/signup?src=pricing">Or start free now <span class="arr">→</span></a>
+      <p class="lead" style="margin-top:22px;">You don’t need a sales call to get started. Founders is free, and you can upgrade anytime. If you’d like to talk through a larger team, becoming a Trusted Advisor, or which plan fits, send a note and a real person will reply.</p>
+      <div class="contact-alt">
+        <span class="contact-alt-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+        <span class="contact-alt-txt">
+          <span class="contact-alt-k">Prefer email?</span>
+          <a class="contact-alt-addr" id="contactEmail" href="#talk-to-sales">Email our team</a>
+        </span>
+        <button type="button" class="contact-copy" id="contactCopy" hidden>Copy</button>
+      </div>
+      <div class="contact-alt contact-alt-phone">
+        <span class="contact-alt-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <span class="contact-alt-txt">
+          <span class="contact-alt-k">Rather talk it through?</span>
+          <a class="contact-alt-addr" href="tel:+12155982221">(215) 598-2221</a>
+        </span>
+      </div>
+      <div class="contact-alt contact-alt-start">
+        <span class="contact-alt-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
+        <span class="contact-alt-txt">
+          <span class="contact-alt-k">Ready to try it?</span>
+          <a class="contact-alt-addr" href="https://app.diligenceready.com/signup?src=pricing">Start free now <span class="arr">→</span></a>
+        </span>
+      </div>
     </div>
     <div class="reveal" style="transition-delay:.1s">
       <form class="contact-form" id="salesForm" name="sales-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="sales-inquiry" />
-        <p hidden><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
-        <div class="field">
+        <p hidden><label>Don’t fill this out if you’re human: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+        <div class="field-row">
+          <div class="field">
           <label for="ts-name">Name</label>
           <input id="ts-name" name="name" type="text" autocomplete="name" required placeholder="Jane Founder" />
         </div>
@@ -667,13 +696,14 @@
           <label for="ts-email">Work email</label>
           <input id="ts-email" name="email" type="email" autocomplete="email" required placeholder="jane@company.com" />
         </div>
+        </div>
         <div class="field">
           <label for="ts-company">Company <span style="text-transform:none;letter-spacing:0;">(optional)</span></label>
           <input id="ts-company" name="company" type="text" autocomplete="organization" placeholder="Acme Corp" />
         </div>
         <div class="field">
-          <label for="ts-question">Your question <span style="text-transform:none;letter-spacing:0;">(optional)</span></label>
-          <textarea id="ts-question" name="question" rows="3" maxlength="1000" placeholder="Team size, plan, Trusted Advisor terms…" style="min-height:76px;"></textarea>
+          <label for="ts-question">How can we help? <span style="text-transform:none;letter-spacing:0;">(optional)</span></label>
+          <textarea id="ts-question" name="question" rows="3" maxlength="1000" placeholder="Team size, which plan, Trusted Advisor terms…"></textarea>
         </div>
         <label for="ts-callback" style="display:flex;align-items:center;gap:10px;cursor:pointer;text-transform:none;letter-spacing:0;font-family:inherit;font-size:14.5px;color:var(--ink-2);">
           <input id="ts-callback" name="callback" type="checkbox" value="yes" style="width:18px;height:18px;padding:0;margin:0;accent-color:var(--coral);box-shadow:none;" />
@@ -683,9 +713,9 @@
           <label for="ts-phone">Phone <span style="text-transform:none;letter-spacing:0;">(optional)</span></label>
           <input id="ts-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 010 0000" />
         </div>
-        <button class="btn btn-accent btn-lg" type="submit" id="ts-submit">Send to sales <span class="arr">→</span></button>
-        <p class="contact-note" id="ts-error" role="alert" hidden style="color:var(--coral-ink-s);">That didn't go through. Please try again in a moment.</p>
-        <p class="contact-note">This doesn't create an account. A real person on our team reads every note.</p>
+        <button class="btn btn-accent btn-lg" type="submit" id="ts-submit">Send message <span class="arr">→</span></button>
+        <p class="contact-note" id="ts-error" role="alert" hidden style="color:var(--coral-ink-s);">That didn’t go through. Please try again in a moment.</p>
+        <p class="contact-note">This doesn’t create an account. A real person on our team replies, usually within one business day.</p>
       </form>
       <div class="contact-form" id="ts-thanks" role="status" tabindex="-1" hidden style="text-align:center;align-items:center;">
         <span class="eyebrow" style="justify-content:center;">Message sent</span>
@@ -728,7 +758,7 @@
 </script>
 
 <!-- ============ FINAL CTA ============ -->
-<section class="sec-pad hm-uni-host" style="padding-top:0;" data-screen-label="Final CTA">
+<section class="sec-pad hm-uni-host" id="demo" data-screen-label="Final CTA">
   <div class="wrap">
     <div class="final-card reveal">
       <span class="lp-pill lp-pill-final"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg> Free for founders</span>
@@ -736,7 +766,7 @@
       <p class="lead">Start on Founders for free with the full cap table, 3 users and 1 scenario. Upgrade only when you outgrow the tier.</p>
       <div class="hero-cta">
         <a class="btn btn-accent btn-lg" href="https://app.diligenceready.com/signup?src=pricing">Start free <span class="arr">→</span></a>
-        <a class='btn btn-ghost btn-lg' href='./#contact'>Contact</a>
+        <a class='btn btn-ghost btn-lg' href='#talk-to-sales'>Talk to us</a>
       </div>
     </div>
   </div>
@@ -953,6 +983,10 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e
 <script>
 /* whole plan card clicks through to its button (welcome-page pattern) */
 (function(){document.querySelectorAll('.price-card').forEach(function(c){var a=c.querySelector('a.btn[href]');if(!a)return;c.setAttribute('data-href',a.href);c.addEventListener('click',function(e){if(e.target.closest('a,button'))return;a.click();});});})();
+</script>
+<script>
+  (function(){var to=['info','diligenceready.com'].join('@');var a=document.getElementById('contactEmail');if(a){a.href='mailto:'+to;a.textContent=to;}
+  var c=document.getElementById('contactCopy');if(c&&navigator.clipboard){c.hidden=false;c.addEventListener('click',function(){navigator.clipboard.writeText(to).then(function(){c.textContent='Copied';c.classList.add('is-done');setTimeout(function(){c.textContent='Copy';c.classList.remove('is-done');},1800);});});}})();
 </script>
 </body>
 </html>
