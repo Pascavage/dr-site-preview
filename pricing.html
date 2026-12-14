@@ -168,6 +168,17 @@
 .cmp-table td.us{font-weight:500;background:#fff}
 @media (max-width:560px){.cmp-table th,.cmp-table td{padding:12px 10px;font-size:13px}.cmp-table thead th,.cmp-table thead td{padding:10px;font-size:9.5px;letter-spacing:.06em}.cmp-table tbody th{width:31%}}
 @media (max-width:880px){.pp-band .pp-points{grid-template-columns:1fr}}
+
+/* Dec 7 cleanup: consistent icons, even table columns, cleaner credit meter, balanced headings */
+.pillar .pic{background:var(--midnight);color:var(--cream)}
+.scale-table{table-layout:fixed}
+.scale-table thead th:first-child,.scale-table tbody th{width:26%}
+.cred-card{padding-bottom:26px}
+.cred-bar{top:auto;right:auto;left:0;bottom:0;height:4px;width:var(--h,40%)}
+.section-title,.page-hero .display,.final-card .display{text-wrap:balance}
+.lead,.blurb,.pp-pt p,.pillar p{text-wrap:pretty}
+.pp-band .sec-head{max-width:880px!important}
+@media (max-width:560px){.scale-table thead th:first-child,.scale-table tbody th{width:34%}}
 </style>
 <script src="preview-video.js"></script>
 </head>
@@ -249,13 +260,13 @@
         <div class="tier">Founders</div>
         <div class="price" data-m="$0<span class='per'> /mo</span>" data-a="$0<span class='per'> /mo</span>">$0<span class="per"> /mo</span></div>
         <div class="price-bill" data-m="free forever" data-a="free forever">free forever</div>
-        <p class="blurb">Free forever. The full cap table from day one.</p>
+        <p class="blurb">The full cap table from day one.</p>
         <a class="btn btn-accent" href="https://app.diligenceready.com/signup?src=pricing">Start free</a>
         <ul class="price-feats">
           <li><span class="ck">✓</span> <span><b>3 users</b> (internal &amp; investor)</span></li>
-          <li><span class="ck">✓</span> <span>Full cap table</span></li>
-          <li><span class="ck">✓</span> <span><b>1 scenario</b></span></li>
           <li><span class="ck">✓</span> <span><b>150 AI credits</b>/mo</span></li>
+          <li><span class="ck">✓</span> <span>Full cap table</span></li>
+          <li><span class="ck">✓</span> <span>1 scenario</span></li>
           <li><span class="ck">✓</span> <span>1 data room (3 guests), 1 board (5 invitees)</span></li>
           <li><span class="ck">✓</span> <span>Online forum support</span></li>
         </ul>
@@ -281,7 +292,7 @@
         <p class="blurb">Everything in Standard, plus:</p>
         <span class="btn btn-soon" role="button" aria-disabled="true">Coming soon</span>
         <ul class="price-feats">
-          <li><span class="ck">✓</span> <span><b>25 users</b></span></li>
+          <li><span class="ck">✓</span> <span><b>25 users</b> (internal &amp; investor)</span></li>
           <li><span class="ck">✓</span> <span><b>5,000 AI credits</b>/mo</span></li>
           <li><span class="ck">✓</span> <span>Unlimited data rooms &amp; boards</span></li>
           <li><span class="ck">✓</span> <span>QuickBooks + Zapier integrations <i class="soon">soon</i></span></li>
@@ -295,7 +306,7 @@
         <p class="blurb">Everything in Growth, plus:</p>
         <span class="btn btn-soon" role="button" aria-disabled="true">Coming soon</span>
         <ul class="price-feats">
-          <li><span class="ck">✓</span> <span><b>100 users</b></span></li>
+          <li><span class="ck">✓</span> <span><b>100 users</b> (internal &amp; investor)</span></li>
           <li><span class="ck">✓</span> <span><b>12,000 AI credits</b>/mo</span></li>
           <li><span class="ck">✓</span> <span>NetSuite + additional integrations <i class="soon">soon</i></span></li>
           <li><span class="ck">✓</span> <span>Dedicated customer success manager</span></li>
@@ -310,7 +321,7 @@
   <div class="wrap">
     <div class="sec-head reveal" style="max-width:760px;">
       <span class="eyebrow on-dark">No per-page fees</span>
-      <h2 class="section-title" style="color:var(--cream);margin-top:18px;">Priced for growing companies. <span style="font-style:italic;color:var(--coral);font-family:var(--serif)">Not per page.</span></h2>
+      <h2 class="section-title" style="color:var(--cream);margin-top:18px;">Priced for growing companies. <span style="font-style:italic;color:var(--coral);font-family:var(--serif)">Not&nbsp;per&nbsp;page.</span></h2>
       <p class="lead" style="color:var(--ice);margin-top:22px;">Typical per-page data rooms charge by document volume, so the invoice can grow with the deal. Here the <a href='./learn/what-is-a-data-room' style="text-decoration:underline;text-underline-offset:2px;">data room</a> is part of your plan: your files stay in your own Google Drive or OneDrive, and nothing is charged by the page. We don't nickel-and-dime you per page. To see how per-page, per-user and flat pricing compare, read <a href='./learn/data-room-pricing' style="text-decoration:underline;text-underline-offset:2px;">how data room pricing works</a>.</p>
     </div>
     <div class="pp-points">
@@ -343,32 +354,32 @@
     </div>
     <div class="feat-cards">
       <div class="pillar reveal">
-        <div class="pic">▦</div>
+        <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 10h16M4 15h16M10 5v14"/></svg></div>
         <h3>Full cap table</h3>
         <p>Every share class, SAFE and option grant in one place. Version history shows every change, and you can take a snapshot before a raise or board meeting. Export an investor-ready PDF in one click.</p>
       </div>
       <div class="pillar reveal" style="transition-delay:.05s">
-        <div class="pic coral">◷</div>
+        <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19V11M10 19V6M15 19v-5M20 19V9"/></svg></div>
         <h3>Financial reporting &amp; reminders</h3>
         <p>Pick monthly, quarterly or annual, even if your year doesn't end in December. Each period opens on time and reminds you <a href='./learn/financial-reporting-for-startups' style="text-decoration:underline;text-underline-offset:2px;">which statements are due</a>.</p>
       </div>
       <div class="pillar reveal" style="transition-delay:.1s">
-        <div class="pic">✓</div>
+        <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M8 5.5H6v14h12v-14h-2"/><path d="M9 13l2 2 4-4"/></svg></div>
         <h3>Diligence checklist</h3>
         <p>Start from templates you control. Attach documents to each item, and the checklist shows what's matched and what's missing.</p>
       </div>
       <div class="pillar reveal" style="transition-delay:.15s">
-        <div class="pic coral">▤</div>
+        <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h7l2 2h9v10H3z"/></svg></div>
         <h3>Your own storage</h3>
         <p>Connect Google Drive or OneDrive once. Files stay in a folder you own, and the room shows them from there.</p>
       </div>
       <div class="pillar reveal" style="transition-delay:.2s">
-        <div class="pic">⊘</div>
+        <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M4 20L20 4"/></svg></div>
         <h3>No per-page data room fees</h3>
         <p>Page count never changes the price. Your plan's data rooms are included.</p>
       </div>
       <div class="pillar reveal" style="transition-delay:.25s">
-        <div class="pic coral">◎</div>
+        <div class="pic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/><path d="M16 5.5a3 3 0 010 5M18 14c2 .6 3 2.3 3 5"/></svg></div>
         <h3>No per-seat fees</h3>
         <p>Your team and investors count together, up to 3, 10, 25 or 100 users. No charge per person within that limit.</p>
       </div>
@@ -443,7 +454,7 @@
   <div class="wrap">
     <div class="sec-head center reveal">
       <span class="eyebrow center">AI credits</span>
-      <h2 class="section-title" style="margin-top:18px;">AI that's included — <span class="accent-line">and easy to top up.</span></h2>
+      <h2 class="section-title" style="margin-top:18px;">AI that's included, <span class="accent-line">and easy to top&nbsp;up.</span></h2>
       <p class="lead" style="margin-top:20px;max-width:680px;margin-left:auto;margin-right:auto;">Every plan includes monthly AI credits. A credit is how we price AI work in plain terms — a cap-table question costs a few, reading a signed SAFE into your cap table costs more. Your plan resets monthly; you only buy more if you want to.</p>
     </div>
     <div class="cred-head reveal">Need more? Buy credit packs</div>
